@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методы доступа к элементам</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Применение методов доступа к элементам HTML-страницы</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Пример манипуляций с элементами</h2>
+            
+            <!-- Элементы для работы с getElementById -->
+            <div class="box" id="box1">Элемент 1</div>
+            <div class="box" id="box2">Элемент 2</div>
+            <button id="changeColorBtn">Сменить цвет элементов</button>
+            
+            <!-- Элементы для работы с getElementsByClassName -->
+            <h3>Элементы с общим классом:</h3>
+            <div class="special-box">Special 1</div>
+            <div class="special-box">Special 2</div>
+            <div class="special-box">Special 3</div>
+            <button id="toggleBorderBtn">Переключить границу</button>
+            
+            <!-- Элементы для работы с querySelector -->
+            <h3>Работа с querySelector:</h3>
+            <div id="unique-element">Уникальный элемент</div>
+            <button id="changeTextBtn">Изменить текст</button>
+            
+            <!-- Элементы для работы с querySelectorAll -->
+            <h3>Список элементов:</h3>
+            <ul class="item-list">
+                <li>Пункт 1</li>
+                <li>Пункт 2</li>
+                <li>Пункт 3</li>
+            </ul>
+            <button id="highlightItemsBtn">Выделить пункты</button>
+            
+            <!-- Блок для вывода информации -->
+            <div id="output"></div>
+        </section>
+    </main>
+    <footer>
+        <p>© Karpuk Maksim</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
